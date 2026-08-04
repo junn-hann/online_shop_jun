@@ -1,4 +1,4 @@
-src/components/Footer.vue
+    
 <script setup>
 const tahun = new Date().getFullYear()
 </script>
