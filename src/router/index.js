@@ -1,7 +1,7 @@
 import { createRouter, createWebHistory } from 'vue-router'
-import LandingPage from '../pages/AboutPage.vue'
-import ProductPage from '../pages/LandingPage.vue'
-import AboutPage from '../pages/ProductPage.vue'
+import LandingPage from '../pages/LandingPage.vue'
+import ProductPage from '../pages/ProductPage.vue'
+import AboutPage from '../pages/AboutPage.vue'
 const router = createRouter({
  history: createWebHistory(),
  routes: [
