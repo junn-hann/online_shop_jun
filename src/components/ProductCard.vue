@@ -73,9 +73,9 @@ function tutupPreview() {
     <h3>{{ nama }}</h3> 
     <p>Rp {{ harga.toLocaleString('id-ID') }}</p>
     <div class="btn-grad"> 
-      <button @click="berhasildibeli(beli)">beli</button>  
-      <button style="color: lightblue;" @click="tambahKeKeranjang(nama)">Tambah ke Keranjang</button> 
-    </div> 
+    <button @click="berhasildibeli(beli)">beli</button>  
+  </div> 
+    <button style="color: lightblue;" @click="tambahKeKeranjang(nama)">Tambah ke Keranjang</button> 
   </div> 
   
   <div v-if="gambarDipilih" class="preview-overlay" @click="tutupPreview"> 

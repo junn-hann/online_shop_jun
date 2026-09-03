@@ -13,8 +13,8 @@ nav {
   background-color: lightskyblue;
   border-radius: 10px;
   color: white;
-  text-align: center;
   padding:5px;
+  text-align: center;
 }
 
 
